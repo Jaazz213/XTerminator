@@ -1,31 +1,31 @@
 # XTerminator
 
-Terminal para Windows, Linux e macOS com SSH em abas, SFTP, RDP, VNC, Telnet, serial,
-túneis SSH, MultiExec e cofre de senhas cifrado. Feito pela **ZeroTrace Solutions**.
+Terminal for Windows, Linux and macOS with tabbed SSH, SFTP, RDP, VNC, Telnet, serial, SSH
+tunnels, MultiExec and an encrypted password vault. Made by **ZeroTrace Solutions**.
 
-Este repositório tem os instaladores e a página do programa.
+This repository has the program's installers and its web page.
 
-## Baixar
+## Download
 
-Tudo fica em **[Releases](https://github.com/Jaazz213/XTerminator/releases/latest)**:
+Everything is in **[Releases](https://github.com/Jaazz213/XTerminator/releases/latest)**:
 
-| Sistema | Arquivo |
+| System | File |
 |---|---|
-| Windows 10 e 11 (64 bits) | instalador `.msi` ou versão portátil `.zip` |
-| Ubuntu 22.04+ e Debian 12+ | `.deb` |
+| Windows 10 and 11 (64-bit) | `.msi` installer or portable `.zip` |
+| Ubuntu 22.04+ and Debian 12+ | `.deb` |
 | Fedora | `.rpm` |
-| macOS 12 ou mais novo | `.dmg` ([versão 3.1.3](https://github.com/Jaazz213/XTerminator/releases/tag/v3.1.3) por enquanto) |
+| macOS 12 or later | `.dmg` ([version 3.1.3](https://github.com/Jaazz213/XTerminator/releases/tag/v3.1.3) for now) |
 
-## Conferir os arquivos
+## Check the files
 
-Cada versão traz um `SHA256SUMS.txt`. Os programas e o instalador do Windows são assinados
-com um certificado próprio:
+Each version comes with a `SHA256SUMS.txt`. The Windows programs and installer are signed
+with our own certificate:
 
-- até a versão 3.1.4: `JaazzSolutions-CodeSigning.cer` (o nome antigo da empresa);
-- depois da 3.1.4: `ZeroTraceSolutions-CodeSigning.cer`.
+- up to version 3.1.4: `JaazzSolutions-CodeSigning.cer` (the company's former name);
+- after 3.1.4: `ZeroTraceSolutions-CodeSigning.cer`.
 
-## Contato
+## Contact
 
-Dúvidas, problemas e sugestões: <zerotracesolutions@outlook.com>
+Questions, problems and suggestions: <zerotracesolutions@outlook.com>
 
-© 2026 ZeroTrace Solutions. Todos os direitos reservados.
+© 2026 ZeroTrace Solutions. All rights reserved.
