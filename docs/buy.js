@@ -17,10 +17,12 @@
   }[document.documentElement.lang.slice(0, 2)];
   const f = document.getElementById("order"), qty = document.getElementById("qty"), send = document.getElementById("send"), note = document.getElementById("pay-note");
   const mail = document.querySelector(".foot a[href^='mailto:']").href, info = note.textContent;
+  const brl = document.documentElement.dataset.currency === "BRL"; // set by currency.js
+  const sign = brl ? L.us.replace("US$", "R$") : L.us;
   const letter = (subject, lines) => `${mail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent([L.hi, "", ...lines, ""].join("\r\n"))}`;
   function update() {
     const p = f.querySelector("[name=plan]:checked"), n = Math.min(999, Math.max(1, Math.floor(+qty.value) || 1));
-    const total = L.us + (Math.round(p.dataset.price * 100) * n / 100).toLocaleString(L.fmt, { minimumFractionDigits: 2 }) + (p.value === "annual" ? L.year : "");
+    const total = sign + (Math.round((brl ? p.dataset.brl : p.dataset.price) * 100) * n / 100).toLocaleString(L.fmt, { minimumFractionDigits: 2 }) + (p.value === "annual" ? L.year : "");
     document.getElementById("total").textContent = total;
     return { priceId: p.dataset.id, quantity: n };
   }
