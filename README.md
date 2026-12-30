@@ -19,10 +19,7 @@ Everything is in **[Releases](https://github.com/Jaazz213/XTerminator/releases/l
 ## Check the files
 
 Each version comes with a `SHA256SUMS.txt`. The Windows programs and installer are signed
-with our own certificate:
-
-- up to version 3.1.4: `JaazzSolutions-CodeSigning.cer` (the company's former name);
-- after 3.1.4: `ZeroTraceSolutions-CodeSigning.cer`.
+with our own certificate, `ZeroTraceSolutions-CodeSigning.cer`.
 
 ## Contact
 
