@@ -38,7 +38,7 @@
 <div class="w prose doc">
 
 
-<p class="muted">Version 2026-12-30-1, effective December 30, 2026.</p>
+<p class="muted">Version 2026-12-30-2, effective December 30, 2026.</p>
 <p>These terms govern your use of XTerminator (the "program"), developed and distributed by ZeroTrace Solutions (the
 "developer"), and explain how it handles data. Please read them to the end.
 <strong>Clauses that limit rights or liability are in bold.</strong></p>
@@ -50,17 +50,18 @@ date) is recorded only on your computer, inside the program's encrypted database
 
 <h2>2. What XTerminator is</h2>
 <p>XTerminator is a remote session manager (SSH, SFTP, Telnet, RDP, VNC, serial port, local terminals and SSH tunnels) that runs entirely on your
-computer. It requires no account, no sign-up and no connection to the developer's servers. It is an independent project,
+computer. It requires no account and no sign-up. Only the license uses a server of the developer (5.8). It is an independent project,
 not affiliated with MobaXterm, Mobatek or any other product mentioned. Third-party names belong to their owners and are
 used only for identification (for example, when importing sessions).</p>
 
 <h2>3. License</h2>
 <p>You receive a personal, non-exclusive, non-transferable license to install and use the program, for personal or
 professional purposes, under these terms. The Free edition limits how many new sessions, tunnels and snippets you can save.
-The Pro edition removes those limits with a license key, perpetual or annual, checked on your computer. Each Pro
-license is for one person, on up to two of that person's computers. The key is made for each computer's code, which the
-program works out and shows in Help → License. The code does not reveal data about the machine and only reaches us if you
-send it. You can change computers up to twice a year, at no cost. A
+The Pro edition removes those limits with a license, perpetual or annual. Each Pro
+license is for one person, on up to two of that person's computers. It is activated over the internet on each computer (5.8);
+after that, the program works without internet. Reinstalling on the same computer does not count again. To use it on a
+computer besides those two, write to us: we replace the license with a new one, and the computers of the old one go back to
+the Free edition 3 days after a notice on the screen. The same happens with a refunded license. A
 perpetual license covers every future version. When an annual
 license ends, the program goes back to the Free edition, and everything you saved still opens. The license ends if you breach these terms, especially section 4.</p>
 
@@ -78,8 +79,8 @@ access.</li>
 <h2>5. Privacy and data protection</h2>
 <p>This section addresses Brazil's General Data Protection Law (LGPD, Law 13,709/2018), the EU General Data Protection
 Regulation (GDPR) and the California Consumer Privacy Act (CCPA, as amended by the CPRA).</p>
-<p><b>5.1 The developer collects no data.</b> XTerminator sends no information about you or your use to the developer or
-to anyone else (the requests in 5.3 carry only the program's name and version). There is no telemetry of your use, usage statistics, automatic crash reporting, advertising, tracking or user
+<p><b>5.1 The developer does not collect data about your use.</b> Except for what the license needs (5.8), XTerminator sends no information about you or your use to the
+developer or to anyone else (the requests in 5.3 carry only the program's name and version). There is no telemetry of your use, usage statistics, automatic crash reporting, advertising, tracking or user
 account. The developer has no access to anything you store in the program.</p>
 <p><b>5.2 What stays on your computer.</b> Your sessions (names, addresses, ports and usernames), the passwords you
 choose to save, known hosts, tunnels, snippets, icons, settings and the record of your acceptance of these terms are kept
@@ -88,8 +89,8 @@ the portable version, the <code>Data</code> folder next to the program. The inte
 (for example, panel sizes). <strong>If you turn on session logs (off by default), everything shown in the terminals is
 written unencrypted</strong> to the <code>XTerminator\Logs</code> folder in your Documents or to the folder you choose.
 Files you export, save or download with the program are also unencrypted, wherever you choose to put them.</p>
-<p><b>5.3 Network connections.</b> The program connects only to the servers you configure or type, with one
-exception: when it starts, it asks GitHub (a GitHub, Inc. service) which XTerminator version is the latest, to tell you
+<p><b>5.3 Network connections.</b> The program connects only to the servers you configure or type, with two
+exceptions, the license (5.8) and this one: when it starts, it asks GitHub (a GitHub, Inc. service) which XTerminator version is the latest, to tell you
 when a new one is out. The request carries only the program's name and version; as with any internet access, GitHub sees
 the IP address it comes from, under GitHub's terms and privacy policy. You can turn it off in Settings → General →
 Updates. If you click "Update now" or "Download page" in that notice, the new version also comes from GitHub, on the same terms.
@@ -107,14 +108,23 @@ responsible for handling it in line with the law and your organization's rules.<
 correction, portability and deletion of your data. Because the data is only with you, you exercise them directly: view
 and correct everything in the program, and delete everything by removing the data folder, the logs and any files you
 exported, saved or downloaded (section 5.2).
-The developer keeps no copy, so there is nothing to hand over or delete on the developer's side, but you can get in touch
+The developer keeps no copy of that data; for the license data (5.8), you can ask for access, correction or deletion. You can get in touch
 (section 12) with any question. You may also complain to the data protection authority of your country (in Brazil, the
 ANPD).</p>
 <p><b>5.6 Sale and sharing.</b> The developer does not sell or share personal information, including for targeted
 advertising, as those terms are defined in the CCPA.</p>
 <p><b>5.7 Children and teenagers.</b> XTerminator is a technical tool and is not directed to children. It is not intended
-for anyone under 13, and anyone under 18 should use it with a parent's or guardian's consent (LGPD, article 14). Because
-the program collects no data from anyone, it collects no data from children either (US COPPA).</p>
+for anyone under 13, and anyone under 18 should use it with a parent's or guardian's consent (LGPD, article 14). The program does not
+knowingly collect data from children (US COPPA).</p>
+<p><b>5.8 License server.</b> For the Pro license, the program connects over HTTPS to the developer's server. It sends the
+computer's code (a digest of the number that identifies the machine, from which that number cannot be obtained) and the
+license, if there is one; the server also sees the IP address. This happens: <strong>once on each new installation</strong>,
+even in the Free edition, to give Pro back to a computer that already had it (if there is no license for it, the code is not
+stored); when you activate a license; and, while Pro is active, at most once a day, to learn whether it was renewed, replaced
+or refunded. Without internet, the program keeps working. About a buyer, the server keeps the name, e-mail, order number, the license and
+the codes and dates of the activated computers, for as long as the license exists or the law requires, only to fulfil the sale
+and prevent misuse (LGPD, article 7, V and IX; GDPR, article 6(1)(b) and (f)). Payment is handled by Paddle, which processes the purchase
+data under its own policy. The connections go through the network of Cloudflare, Inc.</p>
 
 <h2>6. Security: what the program does and does not do</h2>
 <ul>
