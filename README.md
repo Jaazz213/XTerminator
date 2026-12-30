@@ -14,7 +14,7 @@ Everything is in **[Releases](https://github.com/Jaazz213/XTerminator/releases/l
 | Windows 10 and 11 (64-bit) | `.msi` installer or portable `.zip` |
 | Ubuntu 22.04+ and Debian 12+ | `.deb` |
 | Fedora | `.rpm` |
-| macOS 12 or later | `.dmg` ([version 3.1.3](https://github.com/Jaazz213/XTerminator/releases/tag/v3.1.3) for now) |
+| macOS 12 or later | `.dmg` |
 
 ## Check the files
 
